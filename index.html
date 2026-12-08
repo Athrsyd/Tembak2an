@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shooter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="gameBoard">
+      <section class="lobby" id="lobby">
+        <div class="lobbyContainer">
+          <header>
+            <img src="./Sprites/shooter.png" alt="" />
+          </header>
+
+          <div class="inputs">
+            <input
+              id="usernameInput"
+              name="username"
+              type="text"
+              placeholder="Input Username..."
+            />
+            <select name="level" id="levelInput">
+              <option value="">Select Level</option>
+              <option value="easy">Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+          </div>
+
+          <div class="chooseSkins">
+            <div class="gunSkins">
+              <label for="gun1">
+                <img src="./Sprites/gun1.png" alt="" />
+                <input type="radio" name="gun" value="gun1" id="gun1" />
+              </label>
+              <label for="gun2">
+                <img src="./Sprites/gun2.png" alt="" />
+                <input type="radio" name="gun" value="gun2" id="gun2" />
+              </label>
+            </div>
+
+            <div class="targetSkins">
+              <label for="target1">
+                <img src="./Sprites/target1.png" alt="" />
+                <input
+                  type="radio"
+                  name="target"
+                  value="target1"
+                  id="target1"
+                />
+              </label>
+              <label for="target2">
+                <img src="./Sprites/target2.png" alt="" />
+                <input
+                  type="radio"
+                  name="target"
+                  value="target2"
+                  id="target2"
+                />
+              </label>
+              <label for="target3">
+                <img src="./Sprites/target3.png" alt="" />
+                <input
+                  type="radio"
+                  name="target"
+                  value="target3"
+                  id="target3"
+                />
+              </label>
+            </div>
+
+            <div class="buttons">
+              <button id="playGameBtn">Play Game</button>
+              <button id="instructionToogle">Instruction</button>
+            </div>
+          </div>
+          <!-- Insctruction  -->
+        </div>
+
+        <div class="inscturctionMenu" id="inscturctionMenu">
+          <button id="closeInstructionBtn">X</button>
+          <div class="content">
+            <h1>How to play game</h1>
+            <ol>
+              <li>Input username</li>
+              <li>Point the pointer at target</li>
+              <li>Click to shoot</li>
+              <li>Get as many points as possible</li>
+              <li>Enjoy!</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="gamePlay" id="gamePlay">
+        
+        <h1 id="counter"></h1>
+        <div class="modal">
+          <h1 id="modalTitle">test</h1>
+          <p id="modalDescription">Lorem, ipsum. Lorem, ipsum dolor.</p>
+          <div class="buttonsGame">
+            <button id="restartBtn">Restart</button>
+            <button id="saveBtn">Back to lobby <br>(save game)</button>
+          </div>
+        </div>
+        <img src="./Sprites/pointer.png" alt="" class="pointer" />
+        <div class="gamePlace">
+          <nav class="gameNav">
+            <h2 id="playerName">Player Name</h2>
+            <h2 id="scoreDisplay">Score : 30</h2>
+            <h2 id="timerDisplay">Time : 00:22</h2>
+          </nav>
+          <main class="displayGame">
+            <img
+              src="./Sprites/background.jpg"
+              alt="Game background"
+              class="background"
+            />
+            <!-- <img src="./Sprites/target1.png" alt="" class="target" /> -->
+            <img src="./Sprites/boom.png" alt="" class="boom hidden" />
+
+            <div class="gunner">
+              <img src="" alt="" id="gunnerSkinDisplay"/>
+            </div>
+          </main>
+        </div>
+        <aside class="gameSidebar">
+          <h1>LEADERBOARD</h1>
+          <select name="sortBy" id="sortBySelect">
+            <option value="score">Sort by Score</option>
+            <option value="time">Sort by Time</option>
+          </select>
+
+          <div class="leaderboardWrapper">
+            
+          </div>
+        </aside>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
