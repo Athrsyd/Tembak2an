@@ -40,11 +40,11 @@ let isPause = false
 let isGameEnd = false
 let isInscturctionOpen = false
 let dataUser = {
-    username: 'test',
-    level: "medium",
+    username: '',
+    level: "",
     score: 0,
-    target: 'target1',
-    gun: 'gun1',
+    target: '',
+    gun: '',
     time: null
 }
 const timeData = {
